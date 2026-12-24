@@ -1,0 +1,10 @@
+[package]
+name = "shipment-proof-variants"
+version = "0.1.0"
+edition = "2021"
+description = "Async Rust CLI for logistics proof uploads and image variants."
+license = "MIT"
+
+[[bin]]
+name = "shipment-proof"
+path = "src/shipment_proof.rs"

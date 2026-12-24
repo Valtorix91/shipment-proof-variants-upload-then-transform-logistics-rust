@@ -1,0 +1,19 @@
+# shipment-proof-variants-upload-then-transform-logistics-rust
+
+> Async Rust CLI that creates proof-photo upload plans and image variants for shipment events.
+
+## What this repository proves
+
+User outcome: A runnable CLI workflow for creating logistics proof upload plans and routing damaged deliveries to review.
+Use case: shipment-proof-images
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url: String`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign, image.resize, image.compress
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
